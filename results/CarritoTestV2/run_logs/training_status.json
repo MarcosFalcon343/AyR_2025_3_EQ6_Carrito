@@ -1,0 +1,29 @@
+{
+    "My Behavior": {
+        "checkpoints": [
+            {
+                "steps": 463810,
+                "file_path": "results\\CarritoTestV2\\My Behavior\\My Behavior-463810.onnx",
+                "reward": -0.3933952666266123,
+                "creation_time": 1762896868.6141531,
+                "auxillary_file_paths": [
+                    "results\\CarritoTestV2\\My Behavior\\My Behavior-463810.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 463810,
+            "file_path": "results\\CarritoTestV2\\My Behavior.onnx",
+            "reward": -0.3933952666266123,
+            "creation_time": 1762896868.6141531,
+            "auxillary_file_paths": [
+                "results\\CarritoTestV2\\My Behavior\\My Behavior-463810.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "My Behavior": {
+        "checkpoints": [
+            {
+                "steps": 499962,
+                "file_path": "results\\CarroTest_Final\\My Behavior\\My Behavior-499962.onnx",
+                "reward": -0.47586636689084116,
+                "creation_time": 1762870557.0890126,
+                "auxillary_file_paths": [
+                    "results\\CarroTest_Final\\My Behavior\\My Behavior-499962.pt"
+                ]
+            },
+            {
+                "steps": 721210,
+                "file_path": "results\\CarroTest_Final\\My Behavior\\My Behavior-721210.onnx",
+                "reward": null,
+                "creation_time": 1762871783.8945844,
+                "auxillary_file_paths": [
+                    "results\\CarroTest_Final\\My Behavior\\My Behavior-721210.pt"
+                ]
+            },
+            {
+                "steps": 999995,
+                "file_path": "results\\CarroTest_Final\\My Behavior\\My Behavior-999995.onnx",
+                "reward": -0.515896812081337,
+                "creation_time": 1762873426.4671855,
+                "auxillary_file_paths": [
+                    "results\\CarroTest_Final\\My Behavior\\My Behavior-999995.pt"
+                ]
+            },
+            {
+                "steps": 1499967,
+                "file_path": "results\\CarroTest_Final\\My Behavior\\My Behavior-1499967.onnx",
+                "reward": -0.2281265737498567,
+                "creation_time": 1762876547.6927016,
+                "auxillary_file_paths": [
+                    "results\\CarroTest_Final\\My Behavior\\My Behavior-1499967.pt"
+                ]
+            },
+            {
+                "steps": 1529984,
+                "file_path": "results\\CarroTest_Final\\My Behavior\\My Behavior-1529984.onnx",
+                "reward": null,
+                "creation_time": 1762876758.744559,
+                "auxillary_file_paths": [
+                    "results\\CarroTest_Final\\My Behavior\\My Behavior-1529984.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1529984,
+            "file_path": "results\\CarroTest_Final\\My Behavior.onnx",
+            "reward": null,
+            "creation_time": 1762876758.744559,
+            "auxillary_file_paths": [
+                "results\\CarroTest_Final\\My Behavior\\My Behavior-1529984.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "My Behavior": {
+        "checkpoints": [
+            {
+                "steps": 97,
+                "file_path": "results\\CarroTest1\\My Behavior\\My Behavior-97.onnx",
+                "reward": -8.865978752416511e-05,
+                "creation_time": 1762825483.856643,
+                "auxillary_file_paths": [
+                    "results\\CarroTest1\\My Behavior\\My Behavior-97.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 97,
+            "file_path": "results\\CarroTest1\\My Behavior.onnx",
+            "reward": -8.865978752416511e-05,
+            "creation_time": 1762825483.856643,
+            "auxillary_file_paths": [
+                "results\\CarroTest1\\My Behavior\\My Behavior-97.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

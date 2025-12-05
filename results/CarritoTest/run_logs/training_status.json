@@ -1,0 +1,65 @@
+{
+    "My Behavior": {
+        "checkpoints": [
+            {
+                "steps": 499938,
+                "file_path": "results\\CarritoTest\\My Behavior\\My Behavior-499938.onnx",
+                "reward": 0.23047107567981584,
+                "creation_time": 1762891602.8681924,
+                "auxillary_file_paths": [
+                    "results\\CarritoTest\\My Behavior\\My Behavior-499938.pt"
+                ]
+            },
+            {
+                "steps": 999997,
+                "file_path": "results\\CarritoTest\\My Behavior\\My Behavior-999997.onnx",
+                "reward": -0.07458494556097624,
+                "creation_time": 1762893356.6927366,
+                "auxillary_file_paths": [
+                    "results\\CarritoTest\\My Behavior\\My Behavior-999997.pt"
+                ]
+            },
+            {
+                "steps": 1190018,
+                "file_path": "results\\CarritoTest\\My Behavior\\My Behavior-1190018.onnx",
+                "reward": null,
+                "creation_time": 1762894360.6597946,
+                "auxillary_file_paths": [
+                    "results\\CarritoTest\\My Behavior\\My Behavior-1190018.pt"
+                ]
+            },
+            {
+                "steps": 1499968,
+                "file_path": "results\\CarritoTest\\My Behavior\\My Behavior-1499968.onnx",
+                "reward": -0.02995450444238183,
+                "creation_time": 1762897976.4167056,
+                "auxillary_file_paths": [
+                    "results\\CarritoTest\\My Behavior\\My Behavior-1499968.pt"
+                ]
+            },
+            {
+                "steps": 1653473,
+                "file_path": "results\\CarritoTest\\My Behavior\\My Behavior-1653473.onnx",
+                "reward": -0.1469378606916507,
+                "creation_time": 1762898713.9691005,
+                "auxillary_file_paths": [
+                    "results\\CarritoTest\\My Behavior\\My Behavior-1653473.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1653473,
+            "file_path": "results\\CarritoTest\\My Behavior.onnx",
+            "reward": -0.1469378606916507,
+            "creation_time": 1762898713.9691005,
+            "auxillary_file_paths": [
+                "results\\CarritoTest\\My Behavior\\My Behavior-1653473.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
